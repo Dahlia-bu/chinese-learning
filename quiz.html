@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz - 中文学习</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>中文学习</h1>
+
+        <nav>
+            <a href="index.html">🏠 Home</a>
+            <a href="vocabulary.html">📚 Vocabulary</a>
+            <a href="flashcards.html">🧠 Flashcards</a>
+            <a href="quiz.html">✍️ Quiz</a>
+            <a href="reading.html">📖 Reading</a>
+            <a href="progress.html">📊 Progress</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <h2>✍️ Quiz</h2>
+
+        <div class="quiz-card">
+
+            <p id="question-number">Question 1 / 5</p>
+
+            <h3 id="question">“你好”是什么意思？</h3>
+
+            <div id="answers">
+
+                <button onclick="checkAnswer(0)">Xin chào</button>
+
+                <button onclick="checkAnswer(1)">Tạm biệt</button>
+
+                <button onclick="checkAnswer(2)">Cảm ơn</button>
+
+                <button onclick="checkAnswer(3)">Xin lỗi</button>
+
+            </div>
+
+            <p id="result"></p>
+
+            <button id="next-question" onclick="nextQuestion()">
+                下一题
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
